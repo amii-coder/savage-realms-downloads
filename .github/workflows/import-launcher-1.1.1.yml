@@ -1,0 +1,33 @@
+name: Import launcher setup 1.1.1
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/import-launcher-1.1.1.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: savage-launcher-1-1-1-import
+  cancel-in-progress: false
+jobs:
+  mirror:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - name: Verify and publish the tested Windows installer
+        shell: bash
+        run: |
+          set -euo pipefail
+          asset='Savage-Realms-MMO-Setup-1.1.1.exe'
+          sha=db0169ddb92ae7c71c91848ee332ebd7f14cdc9e7823b6cce74e4468ea0bcf5d
+          cd "$RUNNER_TEMP"
+          curl -fsSL --proto '=https' --proto-redir '=https' --max-time 900 --max-filesize 412604196 --retry 1 \
+            'https://savage-realms-deck.taildf0366.ts.net:8443/updates/savage-realms-setup-1.1.1-db0169-transfer.exe' -o "$asset"
+          test "$(stat -c %s "$asset")" = 412604196
+          printf '%s  %s\n' "$sha" "$asset" | sha256sum -c -
+          gh release create launcher-v1.1.1 "$asset" --target "$GITHUB_SHA" --latest=false \
+            --title 'Savage Realms MMO Setup 1.1.1' \
+            --notes 'Windows setup with download percentage, transfer size, and stall detection. The installer bundles the signed player update 1.12.5 and can run over an existing installation.'
