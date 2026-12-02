@@ -1,0 +1,33 @@
+name: Import launcher setup 1.1.3
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/import-launcher-1.1.3.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: savage-launcher-1-1-3-import
+  cancel-in-progress: false
+jobs:
+  mirror:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - name: Verify and publish the tested Windows installer
+        shell: bash
+        run: |
+          set -euo pipefail
+          asset='Savage-Realms-MMO-Setup-1.1.3.exe'
+          sha=11be192925546dd23f468fbab15185025817439af3824d703f863a3ceeb40753
+          cd "$RUNNER_TEMP"
+          curl -fsSL --proto '=https' --proto-redir '=https' --max-time 900 --max-filesize 412609222 --retry 1 \
+            'https://savage-realms-deck.taildf0366.ts.net:8443/updates/savage-realms-setup-1.1.3-11be19-transfer.exe' -o "$asset"
+          test "$(stat -c %s "$asset")" = 412609222
+          printf '%s  %s\n' "$sha" "$asset" | sha256sum -c -
+          gh release create launcher-v1.1.3 "$asset" --target "$GITHUB_SHA" --latest=false \
+            --title 'Savage Realms MMO Setup 1.1.3' \
+            --notes 'Verifies the signed player ZIP directly, removing the temporary 3dxrpg.exe review copy that could fail with Access denied. Run over an existing installation. Includes game version 1.12.5.'
