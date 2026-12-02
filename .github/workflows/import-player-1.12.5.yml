@@ -1,0 +1,37 @@
+name: Import signed player 1.12.5
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/import-player-1.12.5.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: savage-player-1-12-5-import
+  cancel-in-progress: false
+jobs:
+  mirror:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - name: Verify and publish the existing signed player ZIP
+        shell: bash
+        run: |
+          set -euo pipefail
+          asset=savage-realms_1.12.5.zip
+          sha=0d61f5d173db161b654e73eca89cc9030d9e28c160f2ac6b033d6f66c0fb0de4
+          cd "$RUNNER_TEMP"
+          curl -fsSL --proto '=https' --proto-redir '=https' --max-time 600 --max-filesize 175299760 --retry 2 \
+            "https://savage-realms-deck.taildf0366.ts.net:8443/updates/$asset" -o "$asset"
+          test "$(stat -c %s "$asset")" = 175299760
+          printf '%s  %s\n' "$sha" "$asset" | sha256sum -c -
+          if gh release view v1.12.5 --json tagName >/dev/null 2>&1; then
+            gh release upload v1.12.5 "$asset"
+          else
+            gh release create v1.12.5 "$asset" --target "$GITHUB_SHA" \
+              --title "Savage Realms MMO 1.12.5" \
+              --notes "The existing signed Savage Realms player update, hosted on GitHub for automatic launcher downloads."
+          fi
