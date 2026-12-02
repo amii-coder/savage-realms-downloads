@@ -1,0 +1,43 @@
+name: Import launcher setup 1.1.2
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/import-launcher-1.1.2.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: savage-launcher-1-1-2-import
+  cancel-in-progress: false
+jobs:
+  mirror:
+    runs-on: ubuntu-latest
+    timeout-minutes: 24
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - name: Verify and publish the tested Windows installer
+        shell: bash
+        run: |
+          set -euo pipefail
+          asset='Savage-Realms-MMO-Setup-1.1.2.exe'
+          sha=a031cef95166568eaf597a8af3e2447b415c547becbcd01cb4addd4bb0bc2799
+          cd "$RUNNER_TEMP"
+          curl -fsSL --proto '=https' --proto-redir '=https' --max-time 900 --max-filesize 412604239 --retry 1 \
+            'https://savage-realms-deck.taildf0366.ts.net:8443/updates/savage-realms-setup-1.1.2-a031ce-transfer.exe' -o "$asset"
+          test "$(stat -c %s "$asset")" = 412604239
+          printf '%s  %s\n' "$sha" "$asset" | sha256sum -c -
+          verified=false
+          for attempt in $(seq 1 30); do
+            if result=$(curl -fsS --proto '=https' --max-time 10 'https://savage-realms-deck.taildf0366.ts.net:8443/updates/savage-realms-setup-1.1.2-a031ce-verified.txt') && test "$result" = "$sha"; then
+              verified=true
+              break
+            fi
+            sleep 10
+          done
+          test "$verified" = true
+          gh release create launcher-v1.1.2 "$asset" --target "$GITHUB_SHA" --latest=false \
+            --title 'Savage Realms MMO Setup 1.1.2' \
+            --notes 'Shows download percentage and bytes transferred. Includes signed player version 1.12.5. Compatible updates download while you play and stay queued until the character can safely hand off in the current room. Existing players can run this setup over their installation.'
+
