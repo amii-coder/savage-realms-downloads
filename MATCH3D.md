@@ -17,6 +17,8 @@ The loader update applies to an existing 2.5.4 installation. Version 2.5.5 logs 
 - [M3ssage App 1.0.1](https://github.com/amii-coder/savage-realms-downloads/releases/download/match3d-p297-loader-2.5.5/m3ssage-app_v1.0.1.zip)
 - [OBJ Playground 1.0.0](https://github.com/amii-coder/savage-realms-downloads/releases/download/match3d-p297-loader-2.5.5/obj-playground_v1.0.0.zip)
 - [Reborn Graphics Boost 0.2.0](https://github.com/amii-coder/savage-realms-downloads/releases/download/match3d-p297-loader-2.5.5/reborn-graphics-boost_v0.2.0.zip)
+- [Reborn Sea Battle 1.2.0](https://github.com/amii-coder/savage-realms-downloads/releases/download/match3d-p297-loader-2.5.5/reborn-seabattle_v1.2.0.zip)
+- [Retained Editor Pose Collection 1.1.3](https://github.com/amii-coder/savage-realms-downloads/releases/download/match3d-p297-loader-2.5.5/reborn-pose-collection-v1.1.3.zip)
 - [Reborn Native Pose Framework 2.9.8](https://github.com/amii-coder/savage-realms-downloads/releases/download/match3d-p297-loader-2.5.5/pose-framework_v2.9.8.zip)
 - [Wind Skiff 1.1.1](https://github.com/amii-coder/savage-realms-downloads/releases/download/match3d-p297-loader-2.5.5/skyship-test_v1.1.1.zip)
 
