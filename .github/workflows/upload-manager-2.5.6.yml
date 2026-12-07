@@ -1,0 +1,23 @@
+name: Upload Match3D Manager 2.5.6 full ZIP
+on:
+  push:
+    branches: [release-upload-manager-v2.5.6]
+    paths: ['.github/workflows/upload-manager-2.5.6.yml']
+permissions:
+  contents: write
+jobs:
+  upload:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - name: Verify and upload the full ZIP
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          asset=Match3D-Mod-Manager-and-Kit-2.5.6-tools-only.zip
+          curl --fail --silent --show-error --location --retry 2 --connect-timeout 15 --output "$asset" "https://savage-realms-deck.taildf0366.ts.net/launcher/releases/$asset"
+          printf '%s  %s\n' fcf783a00d32200ac1eb49ef066a5c6fb179cbf546ff93fcaea0cf39519d63f4 "$asset" | sha256sum --check
+          gh release upload match3d-manager-v2.5.6 "$asset" --repo "$GITHUB_REPOSITORY"
