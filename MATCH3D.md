@@ -1,9 +1,9 @@
 # Match3D downloads
 
-Use the link for the version you want to share in Discord.
+Share this page in Discord for the current downloads. Each direct download link points to a specific version.
 
 - [Match Phone 1.1.2](https://github.com/amii-coder/savage-realms-downloads/releases/download/match3d-p297-loader-2.5.5/match-phone_v1.1.2.zip)
-- [Pose Positioner 0.3.6](https://github.com/amii-coder/savage-realms-downloads/releases/download/match3d-p297-loader-2.5.5/pose-positioner_v0.3.6.zip)
+- [Pose Positioner 0.3.7](https://github.com/amii-coder/savage-realms-downloads/releases/download/match3d-p297-loader-2.5.5/pose-positioner_v0.3.7.zip)
 - [Corrected Pose Library 1.1.3 (Retained Editor Pose Collection)](https://github.com/amii-coder/savage-realms-downloads/releases/download/match3d-p297-loader-2.5.5/reborn-pose-collection-v1.1.3.zip)
 - [Command Menu 1.1.2](https://github.com/amii-coder/savage-realms-downloads/releases/download/match3d-p297-loader-2.5.5/command-menu_v1.1.2.zip)
 - [M3ssage App 1.0.1](https://github.com/amii-coder/savage-realms-downloads/releases/download/match3d-p297-loader-2.5.5/m3ssage-app_v1.0.1.zip)
