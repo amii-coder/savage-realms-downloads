@@ -66,7 +66,10 @@
       "url": "https://github.com/amii-coder/savage-realms-downloads/releases/download/match3d-p297-loader-2.5.5/pose-framework_v2.9.8.zip",
       "size": 108226,
       "sha256": "9aedb8cfe8f19cac91206452dcb011c4fcd9feab2c53dcb0bfec6156930823b5",
-      "description": "Adds support for compatible custom pose packs through Match’s native pose picker. Enable the framework and a pose pack in the same launcher profile, then open the regular pose menu and choose Special Poses. Available cards depend on the pose roles and, for furniture poses, the compatible furniture.\n\nFor synced custom poses, everyone taking part should enable the same framework and pose pack. The framework loads the animations. Install a pose pack for its animations or use Pose Maker to create your own."
+      "description": "Adds support for compatible custom pose packs through Match’s native pose picker. Enable the framework and a pose pack in the same launcher profile, then open the regular pose menu and choose Special Poses. Available cards depend on the pose roles and, for furniture poses, the compatible furniture.\n\nFor synced custom poses, everyone taking part should enable the same framework and pose pack. The framework loads the animations. Install a pose pack for its animations or use Pose Maker to create your own.",
+      "screenshots": [
+        "https://raw.githubusercontent.com/amii-coder/savage-realms-downloads/main/match3d/mods/media/pose-maker.png"
+      ]
     },
     {
       "mod_id": "pose-positioner",
