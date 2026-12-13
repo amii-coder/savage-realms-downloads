@@ -7,7 +7,10 @@
       "url": "https://github.com/amii-coder/savage-realms-downloads/releases/download/match3d-p297-loader-2.5.5/command-menu_v1.1.2.zip",
       "size": 21812,
       "sha256": "156cf3057c5ac87ae37b232bc52f90496a7f7d6d57fa03b06f90d9823a057f08",
-      "description": "Find Match’s slash commands without memorising them. Open native Chat and click the /> button inside the message box, or press Ctrl+Shift+C while chat is open and you’re outside a text field.\n\nSearch or expand a category, then pick a command. Commands that need extra values show fields for you to fill in. The menu puts the result in your chat draft so you can check it before pressing Enter. No other mod is required."
+      "description": "Find Match’s slash commands without memorising them. Open native Chat and click the /> button inside the message box, or press Ctrl+Shift+C while chat is open and you’re outside a text field.\n\nSearch or expand a category, then pick a command. Commands that need extra values show fields for you to fill in. The menu puts the result in your chat draft so you can check it before pressing Enter. No other mod is required.",
+      "screenshots": [
+        "https://raw.githubusercontent.com/amii-coder/savage-realms-downloads/main/match3d/mods/media/command-menu.png"
+      ]
     },
     {
       "mod_id": "custom-obj-editor",
@@ -52,7 +55,10 @@
       "url": "https://github.com/amii-coder/savage-realms-downloads/releases/download/match3d-p297-loader-2.5.5/match-phone_v1.1.2.zip",
       "size": 72726748,
       "sha256": "e40c0f71fdcc46b9e17b7ca8c130e1bcc5f8a62160281581b7e411b1f7bb24eb",
-      "description": "Adds an in-game handset above Chat. Left-click the phone icon to open it, or hold right-click and drag it to a position you prefer. Tap Match3D to use the website inside the phone. The bottom buttons go Back, Home or Reload. The X shrinks the phone so you can return to the game.\n\nThe phone is the base for optional apps such as M3ssage. It uses Microsoft Edge WebView2, which must already be installed on Windows. Sign in to the website on the phone if you want to use your web account."
+      "description": "Adds an in-game handset above Chat. Left-click the phone icon to open it, or hold right-click and drag it to a position you prefer. Tap Match3D to use the website inside the phone. The bottom buttons go Back, Home or Reload. The X shrinks the phone so you can return to the game.\n\nThe phone is the base for optional apps such as M3ssage. It uses Microsoft Edge WebView2, which must already be installed on Windows. Sign in to the website on the phone if you want to use your web account.",
+      "screenshots": [
+        "https://raw.githubusercontent.com/amii-coder/savage-realms-downloads/main/match3d/mods/media/match-phone.png"
+      ]
     },
     {
       "mod_id": "pose-framework",
