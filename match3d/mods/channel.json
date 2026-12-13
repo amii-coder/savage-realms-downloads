@@ -64,11 +64,14 @@
     },
     {
       "mod_id": "pose-positioner",
-      "version": "0.3.6",
-      "url": "https://github.com/amii-coder/savage-realms-downloads/releases/download/match3d-p297-loader-2.5.5/pose-positioner_v0.3.6.zip",
-      "size": 29822249,
-      "sha256": "4ba20abb7b42875e20b79b7b5a7aafe27c31f077d239fca53da66cbce7c0ddec",
-      "description": "Fine-tune how avatars line up during a regular partner or group pose. Start a pose, then click Positioner or press Ctrl+Shift+J. Choose Position to move your avatar, or select a joint and side to rotate it. Use the coloured handles or the small adjustment buttons, and switch on Fine for smaller changes.\n\nAuto sync shares offsets with other linked players who have the mod. Leaving the pose resets the adjustments. Use this to fit an existing pose to different body sizes or furniture."
+      "version": "0.3.7",
+      "url": "https://github.com/amii-coder/savage-realms-downloads/releases/download/match3d-p297-loader-2.5.5/pose-positioner_v0.3.7.zip",
+      "size": 29714955,
+      "sha256": "725d037bad757f4965a9996e34ab7c0462c4964b9510dcc813b8dda6205525cc",
+      "description": "Fine-tune how avatars line up during a regular partner or group pose. Start a pose, then click Positioner or press Ctrl+Shift+J. Choose Position to move your avatar, or select a joint and side to rotate it. Use the coloured handles or the small adjustment buttons, and switch on Fine for smaller changes.\n\nAuto sync shares offsets with other linked players who have the mod. Leaving the pose resets the adjustments. Use this to fit an existing pose to different body sizes or furniture.\n\nUse slots 1–5 with Save mine and Load mine to keep adjustments for the same pose. If both players use 0.3.7, a partner can choose Allow edits to share temporary control of their position and joints.",
+      "screenshots": [
+        "https://raw.githubusercontent.com/amii-coder/savage-realms-downloads/main/match3d/mods/media/pose-positioner.png"
+      ]
     },
     {
       "mod_id": "reborn-pose-collection",
