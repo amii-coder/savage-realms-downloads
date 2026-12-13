@@ -7,7 +7,7 @@
       "url": "https://github.com/amii-coder/savage-realms-downloads/releases/download/match3d-p297-loader-2.5.5/command-menu_v1.1.2.zip",
       "size": 21812,
       "sha256": "156cf3057c5ac87ae37b232bc52f90496a7f7d6d57fa03b06f90d9823a057f08",
-      "description": "Open a chat command picker in Match. Select a command to put it in the chat box."
+      "description": "Find Match’s slash commands without memorising them. Open native Chat and click the /> button inside the message box, or press Ctrl+Shift+C while chat is open and you’re outside a text field.\n\nSearch or expand a category, then pick a command. Commands that need extra values show fields for you to fill in. The menu puts the result in your chat draft so you can check it before pressing Enter. No other mod is required."
     },
     {
       "mod_id": "custom-obj-editor",
@@ -15,7 +15,7 @@
       "url": "https://github.com/amii-coder/savage-realms-downloads/releases/download/match3d-p297-loader-2.5.5/custom-obj-editor_v0.3.3.zip",
       "size": 24711,
       "sha256": "08f6f18e0605468703c3ffe3881e963c15e6d0eae8990022f8850e443cea11fc",
-      "description": "Import your own OBJ models and place them in the Match World Editor."
+      "description": "Place custom 3D props and scenery in the regular World Editor. Enable this mod with the asset pack you want to use, then open Objects → Tech. Select a labelled tile and use the normal placement, move, rotate and scale tools. Custom objects can be saved in a .world file.\n\nThis is the framework. You can use a compatible object pack or build a pack for your own OBJ models. Other players need the framework and matching pack to see the custom geometry and collision. Keep those packs enabled when you load and resave a world that uses them."
     },
     {
       "mod_id": "m3ssage-app",
@@ -23,7 +23,13 @@
       "url": "https://github.com/amii-coder/savage-realms-downloads/releases/download/match3d-p297-loader-2.5.5/m3ssage-app_v1.0.1.zip",
       "size": 56459,
       "sha256": "361b633bb4ce40cd9a82d26ed18289d82b3d5c96d888234d89b313c035e3d385",
-      "description": "Send messages and photos from the in-game phone. Requires Match Phone."
+      "description": "Adds Chats, Contacts, Camera and Gallery to Match Phone. Open the phone, choose M3ssage, set a phone name and connect. Exchange phone codes, then add your friend in Contacts. Once they accept, open their chat to send messages or photos. Both players need the app and must be connected.\n\nCamera takes a timed photo of your visible game window. Gallery lets you import a picture, apply a filter and send it to a contact. The latest ten messages per conversation stay in memory and expire after 30 minutes or when the phone closes. Requires Match Phone 1.1.0 or newer.",
+      "requires": [
+        {
+          "mod_id": "match-phone",
+          "minimum_version": "1.1.0"
+        }
+      ]
     },
     {
       "mod_id": "match-phone",
@@ -31,7 +37,7 @@
       "url": "https://github.com/amii-coder/savage-realms-downloads/releases/download/match3d-p297-loader-2.5.5/match-phone_v1.1.2.zip",
       "size": 72726748,
       "sha256": "e40c0f71fdcc46b9e17b7ca8c130e1bcc5f8a62160281581b7e411b1f7bb24eb",
-      "description": "Open an in-game phone with the Match website and optional apps, including M3ssage."
+      "description": "Adds an in-game handset above Chat. Left-click the phone icon to open it, or hold right-click and drag it to a position you prefer. Tap Match3D to use the website inside the phone. The bottom buttons go Back, Home or Reload. The X shrinks the phone so you can return to the game.\n\nThe phone is the base for optional apps such as M3ssage. It uses Microsoft Edge WebView2, which must already be installed on Windows. Sign in to the website on the phone if you want to use your web account."
     },
     {
       "mod_id": "pose-framework",
@@ -39,7 +45,7 @@
       "url": "https://github.com/amii-coder/savage-realms-downloads/releases/download/match3d-p297-loader-2.5.5/pose-framework_v2.9.8.zip",
       "size": 108226,
       "sha256": "9aedb8cfe8f19cac91206452dcb011c4fcd9feab2c53dcb0bfec6156930823b5",
-      "description": "Load compatible custom pose packs into the Special Poses tab in Match."
+      "description": "Adds support for compatible custom pose packs through Match’s native pose picker. Enable the framework and a pose pack in the same launcher profile, then open the regular pose menu and choose Special Poses. Available cards depend on the pose roles and, for furniture poses, the compatible furniture.\n\nFor synced custom poses, everyone taking part should enable the same framework and pose pack. The framework loads the animations. Install a pose pack for its animations or use Pose Maker to create your own."
     },
     {
       "mod_id": "pose-positioner",
@@ -47,7 +53,7 @@
       "url": "https://github.com/amii-coder/savage-realms-downloads/releases/download/match3d-p297-loader-2.5.5/pose-positioner_v0.3.6.zip",
       "size": 29822249,
       "sha256": "4ba20abb7b42875e20b79b7b5a7aafe27c31f077d239fca53da66cbce7c0ddec",
-      "description": "Fine-tune your avatar’s position and joints during a partner or group pose. Players with the mod can see synced adjustments."
+      "description": "Fine-tune how avatars line up during a regular partner or group pose. Start a pose, then click Positioner or press Ctrl+Shift+J. Choose Position to move your avatar, or select a joint and side to rotate it. Use the coloured handles or the small adjustment buttons, and switch on Fine for smaller changes.\n\nAuto sync shares offsets with other linked players who have the mod. Leaving the pose resets the adjustments. Use this to fit an existing pose to different body sizes or furniture."
     },
     {
       "mod_id": "reborn-pose-collection",
@@ -55,7 +61,13 @@
       "url": "https://github.com/amii-coder/savage-realms-downloads/releases/download/match3d-p297-loader-2.5.5/reborn-pose-collection-v1.1.3.zip",
       "size": 4507319,
       "sha256": "50d7469196c05fb51511dce2eee2417a7ecc47386fd42a3362bbcab5234a3d38",
-      "description": "Add a collection of custom poses to the Special Poses tab. Requires Reborn Native Pose Framework."
+      "description": "Adds the Retained Editor Pose Collection to the regular Match pose picker. Enable it with Reborn Native Pose Framework, then open Special Poses. Start with the usual partner or group setup for the pose you want. For furniture-specific entries, use matching furniture so the avatars line up as intended.\n\nEveryone taking part in a synced pose needs the same pack and framework. Use Reborn Native Pose Framework 2.9.8 or newer with this catalog release.",
+      "requires": [
+        {
+          "mod_id": "pose-framework",
+          "minimum_version": "2.9.8"
+        }
+      ]
     }
   ]
 }
