@@ -2,6 +2,10 @@
 
 Share this page in Discord for the current downloads. Each direct download link points to a specific version.
 
+**New players** can use [Match3D Mod Manager & Kit 2.5.7](https://savage-realms-deck.taildf0366.ts.net/launcher/releases/Match3D-Mod-Manager-and-Kit-2.5.7-tools-only.zip). Extract the ZIP and open the manager. To play Savage Realms, open **Browse Mods**, add and enable **Savage Realms MMO**, then launch Match from the manager. In Match, press **Shift+F11** to get started.
+
+**Existing Savage Realms players** can sign in with their current account and character. The old standalone launcher continues to receive game updates for now.
+
 - [Match Phone 1.1.2](https://github.com/amii-coder/savage-realms-downloads/releases/download/match3d-p297-loader-2.5.5/match-phone_v1.1.2.zip)
 - [Pose Positioner 0.3.7](https://github.com/amii-coder/savage-realms-downloads/releases/download/match3d-p297-loader-2.5.5/pose-positioner_v0.3.7.zip)
 - [Friend Notifications 0.1.3](https://github.com/amii-coder/savage-realms-downloads/releases/download/match3d-p297-loader-2.5.5/friend-notifications-0.1.3.zip)
@@ -9,7 +13,6 @@ Share this page in Discord for the current downloads. Each direct download link 
 - [Command Menu 1.1.2](https://github.com/amii-coder/savage-realms-downloads/releases/download/match3d-p297-loader-2.5.5/command-menu_v1.1.2.zip)
 - [M3ssage App 1.0.1](https://github.com/amii-coder/savage-realms-downloads/releases/download/match3d-p297-loader-2.5.5/m3ssage-app_v1.0.1.zip)
 - [Reborn Native Pose Framework 2.9.8](https://github.com/amii-coder/savage-realms-downloads/releases/download/match3d-p297-loader-2.5.5/pose-framework_v2.9.8.zip)
-- [Savage Realms MMO Launcher 1.1.3](https://github.com/amii-coder/savage-realms-downloads/releases/download/launcher-v1.1.3/Savage-Realms-MMO-Setup-1.1.3.exe)
 - [Custom OBJ Editor 0.3.3](https://github.com/amii-coder/savage-realms-downloads/releases/download/match3d-p297-loader-2.5.5/custom-obj-editor_v0.3.3.zip)
 - [Reborn Pose Maker 1.0.1](https://github.com/amii-coder/savage-realms-downloads/releases/download/match3d-p297-loader-2.5.5/Reborn-Pose-Maker-1.0.1.zip)
 
