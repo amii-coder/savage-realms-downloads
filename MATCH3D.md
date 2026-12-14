@@ -2,7 +2,7 @@
 
 Share this page in Discord for the current downloads. Each direct download link points to a specific version.
 
-**New players** can use [Match3D Mod Manager & Kit 2.5.8](https://savage-realms-deck.taildf0366.ts.net/launcher/releases/Match3D-Mod-Manager-and-Kit-2.5.8-tools-only.zip). Extract the ZIP and open the manager. To play Savage Realms, open **Browse Mods**, add and enable **Savage Realms MMO**, then launch Match from the manager. In Match, press **Shift+F11** to get started.
+**New players** can use [Match3D Mod Manager & Kit 2.5.8](https://github.com/amii-coder/savage-realms-downloads/releases/download/match3d-manager-v2.5.8/Match3D-Mod-Manager-and-Kit-2.5.8-tools-only.zip). Extract the ZIP and open the manager. To play Savage Realms, open **Browse Mods**, add and enable **Savage Realms MMO**, then launch Match from the manager. In Match, press **Shift+F11** to get started.
 
 **Existing Savage Realms players** can sign in with their current account and character. The old standalone launcher continues to receive game updates for now.
 
