@@ -16,6 +16,8 @@ Share this page in Discord for the current downloads. Each direct download link 
 - [Custom OBJ Editor 0.3.3](https://github.com/amii-coder/savage-realms-downloads/releases/download/match3d-p297-loader-2.5.5/custom-obj-editor_v0.3.3.zip)
 - [Reborn Pose Maker 1.0.1](https://github.com/amii-coder/savage-realms-downloads/releases/download/match3d-p297-loader-2.5.5/Reborn-Pose-Maker-1.0.1.zip)
 
+- [Room Outfits 0.1.19](https://github.com/amii-coder/savage-realms-downloads/releases/download/match3d-p297-loader-2.5.5/room-outfits-0.1.19.zip)
+
 The corrected pose library requires the Native Pose Framework. Reborn Pose Maker is a standalone editor. It includes the full default pose library.
 
 For a new public version, publish the verified package as its own versioned asset, then update its direct link. The manager follows its separate signed update channel.
