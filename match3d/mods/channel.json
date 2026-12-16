@@ -95,6 +95,18 @@
           "minimum_version": "2.9.8"
         }
       ]
+    },
+    {
+      "mod_id": "room-outfits",
+      "title": "Room Outfits",
+      "version": "0.1.19",
+      "url": "https://github.com/amii-coder/savage-realms-downloads/releases/download/match3d-p297-loader-2.5.5/room-outfits-0.1.19.zip",
+      "size": 2102417,
+      "sha256": "c4f5ac21791c1ca71a78b31bdbdd281653baf758692137856f54e4ff3fc6772c",
+      "description": "Change outfits without signing out. Click Outfit and choose a saved .avatar file. Match briefly opens Wardrobe, then the mod rejoins the same room and returns you to your original spot and facing when the spot is reachable. Right-drag Outfit to move the button.\n\nUse an outfit saved from your current character. This version supports Match3D Reborn patch 343.",
+      "screenshots": [
+        "https://raw.githubusercontent.com/amii-coder/savage-realms-downloads/main/match3d/mods/media/room-outfits.jpg"
+      ]
     }
   ]
 }
