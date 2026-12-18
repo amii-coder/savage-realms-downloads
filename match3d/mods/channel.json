@@ -62,11 +62,11 @@
     },
     {
       "mod_id": "pose-framework",
-      "version": "2.9.8",
-      "url": "https://github.com/amii-coder/savage-realms-downloads/releases/download/match3d-p297-loader-2.5.5/pose-framework_v2.9.8.zip",
-      "size": 108226,
-      "sha256": "9aedb8cfe8f19cac91206452dcb011c4fcd9feab2c53dcb0bfec6156930823b5",
-      "description": "Adds support for compatible custom pose packs through Match’s native pose picker. Enable the framework and a pose pack in the same launcher profile, then open the regular pose menu and choose Special Poses. Available cards depend on the pose roles and, for furniture poses, the compatible furniture.\n\nFor synced custom poses, everyone taking part should enable the same framework and pose pack. The framework loads the animations. Install a pose pack for its animations or use Pose Maker to create your own.",
+      "version": "2.9.10",
+      "url": "https://github.com/amii-coder/savage-realms-downloads/releases/download/match3d-p297-loader-2.5.5/pose-framework_v2.9.10-signed.zip",
+      "size": 107131,
+      "sha256": "e4c2707b625b07dff9d51a074b67fda37cd56305a2334817169e10469c601cac",
+      "description": "Adds support for custom pose packs through Match’s native pose picker. Enable the framework and a pose pack in the same launcher profile, then open the regular pose menu and choose Special Poses. Ordinary floor and bed poses share the same catalogue, while other furniture-specific poses use their compatible presets. Available cards also depend on the pose’s assigned body types and roles.\n\nFor synced custom poses, everyone taking part should enable the same framework and matching pose pack. Install an existing creator pack or use Pose Maker to create your own.",
       "screenshots": [
         "https://raw.githubusercontent.com/amii-coder/savage-realms-downloads/main/match3d/mods/media/pose-maker.png"
       ]
@@ -106,6 +106,25 @@
       "description": "Change outfits without signing out. Click Outfit and choose a saved .avatar file. Match briefly opens Wardrobe, then the mod rejoins the same room and returns you to your original spot and facing when the spot is reachable. Right-drag Outfit to move the button.\n\nUse an outfit saved from your current character. This version supports Match3D Reborn patch 343.",
       "screenshots": [
         "https://raw.githubusercontent.com/amii-coder/savage-realms-downloads/main/match3d/mods/media/room-outfits.jpg"
+      ]
+    },
+    {
+      "mod_id": "tandie-pose-package",
+      "title": "Pose Package by Tandie",
+      "version": "1.0.0",
+      "url": "https://github.com/amii-coder/savage-realms-downloads/releases/download/match3d-p297-loader-2.5.5/tandie-pose-package_v1.0.0.zip",
+      "size": 12506,
+      "sha256": "ea78433eede00e690acab65e3f7d1703e587ed55af23b1a97258169d92a9c0bc",
+      "description": "A growing collection of custom poses created by Tandie. Version 1.0.0 includes the Double Middle Finger (Thumbs Folded) solo pose for female avatars. More of Tandie’s poses will be added to this same package as they are released.\n\nAdd the package to your launcher. Pose Framework 2.9.10 or newer is required and will be offered automatically if needed. Enable both, launch Match, and open Select Pose, then Special Poses. Players who want to see synced custom poses should enable the same package and framework.",
+      "icon": "https://raw.githubusercontent.com/amii-coder/savage-realms-downloads/main/match3d/mods/media/tandie-pose-package.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/amii-coder/savage-realms-downloads/main/match3d/mods/media/tandie-pose-package.png"
+      ],
+      "requires": [
+        {
+          "mod_id": "pose-framework",
+          "minimum_version": "2.9.10"
+        }
       ]
     }
   ]
