@@ -97,6 +97,16 @@
       ]
     },
     {
+      "mod_id": "room-arrivals",
+      "version": "0.1.0",
+      "url": "https://github.com/amii-coder/savage-realms-downloads/releases/download/match3d-p297-loader-2.5.5/room-arrivals-0.1.0.zip",
+      "size": 87878,
+      "sha256": "e0678f21bfb059c02fa973421ad9b5564199bd1f280193f3bc172ff7af983ef0",
+      "title": "Room Arrivals",
+      "description": "Hear a soft two-note chime and see a name just below the currency bar when someone joins your room. It works for everyone, including people outside your friends list. If several people arrive together, you’ll hear one chime and see their names together.\n\nAdd Room Arrivals to the launcher, enable it, then choose Play with Mods. It starts automatically after a few seconds in each room. People already there, your own avatar and anyone leaving stay quiet. No other mod is required.",
+      "icon": "https://raw.githubusercontent.com/amii-coder/savage-realms-downloads/main/match3d/mods/media/room-arrivals.png"
+    },
+    {
       "mod_id": "room-outfits",
       "title": "Room Outfits",
       "version": "0.1.19",
